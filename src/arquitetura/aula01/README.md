@@ -1,4 +1,4 @@
-# Aula 02 - Associação entre classes e relatórios
+# Aula 01 - Associação entre classes e relatórios
 
 Modela uma mini-biblioteca com `Autor` e `Livro` associados entre si, e funções de relatório sobre o acervo.
 
@@ -21,10 +21,11 @@ Modela uma mini-biblioteca com `Autor` e `Livro` associados entre si, e funçõe
 Não há script no `package.json` para isso — usar o comando genérico do `ts-node` (conferir):
 
 ```
-npx ts-node src/aula02/main.ts
+npx ts-node src/arquitetura/aula01/main.ts
 ```
 
 ## Notas
 
+- Esta pasta era `src/aula02` antes da reestruturação; o conteúdo não mudou, só o caminho.
 - A associação `Livro -> Autor` é feita no construtor de `Livro`, não no de `Autor`: criar um `Livro` tem o efeito colateral de alterar o `Autor` passado.
 - `main.ts` tem uma linha comentada (`// const livro = new Livro(...)`) com assinatura antiga de `Livro`, sobrando de uma versão anterior do construtor.

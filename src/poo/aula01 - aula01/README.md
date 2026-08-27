@@ -20,8 +20,8 @@ Introduz tipagem básica do TypeScript e a primeira classe do curso, `Livro`.
 Não há script no `package.json` para isso — usar o comando genérico do `ts-node` (conferir):
 
 ```
-npx ts-node src/aula01/livro.ts
-npx ts-node src/aula01/aula1.ts
+npx ts-node src/poo/aula01/livro.ts
+npx ts-node src/poo/aula01/aula1.ts
 ```
 
 ## Notas
