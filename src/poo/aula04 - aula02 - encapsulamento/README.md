@@ -26,9 +26,9 @@ Exemplos e exercícios sobre `private`, `readonly` e getters/setters para proteg
 Não há script no `package.json` para isso — usar o comando genérico do `ts-node` (conferir):
 
 ```
-npx ts-node src/poo/aula04-encapsulamento/exemplo02.ts
-npx ts-node src/poo/aula04-encapsulamento/exercicio02.ts
-npx ts-node src/poo/aula04-encapsulamento/exercicio04.ts
+npx ts-node "src/poo/aula04 - aula02 - encapsulamento/exemplo02.ts"
+npx ts-node "src/poo/aula04 - aula02 - encapsulamento/exercicio02.ts"
+npx ts-node "src/poo/aula04 - aula02 - encapsulamento/exercicio04.ts"
 ```
 
 ## Notas
@@ -37,3 +37,4 @@ npx ts-node src/poo/aula04-encapsulamento/exercicio04.ts
 - `exercicio03.ts` não corrige o problema real do enunciado. O enunciado pergunta o que está errado em `Produto` mesmo com tudo `private`; a resposta esperada é que `setPreco` não valida o valor (aceita `-500`). O comentário no arquivo (`// tava faltando : Produto`) trata como se fosse um erro de tipagem, mas isso não é a causa do problema, então o preço negativo continua passando sem checagem.
 - `exercicio04.ts` tem um bug em `devolverLivro()`: a condição usa atribuição em vez de comparação (`if(this.livrosEmprestados = 0)`). Isso zera `livrosEmprestados` como efeito colateral toda vez que o método é chamado, e como `0` é falso o `return` não executa — a linha seguinte ainda desconta 1, deixando o contador em `-1`. O método não é chamado no código de teste atual, então o bug não aparece na saída.
 - Pasta ainda não commitada no git.
+- Nome da pasta segue a convenção descrita em `src/poo/README.MD` (aula real - aula de referência - título), tirado do cabeçalho de `aula02-exercicios.md`.

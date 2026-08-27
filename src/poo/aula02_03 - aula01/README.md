@@ -23,9 +23,9 @@ Exercícios avulsos de modelagem de classe: estado que muda, achar erros de sint
 Não há script no `package.json` para isso — usar o comando genérico do `ts-node` (conferir):
 
 ```
-npx ts-node src/poo/aula02_03/exercicio1.ts
-npx ts-node src/poo/aula02_03/exercicio4.ts
-npx ts-node src/poo/aula02_03/exercicio5.ts
+npx ts-node "src/poo/aula02_03 - aula01/exercicio1.ts"
+npx ts-node "src/poo/aula02_03 - aula01/exercicio4.ts"
+npx ts-node "src/poo/aula02_03 - aula01/exercicio5.ts"
 ```
 
 ## Notas
@@ -33,3 +33,4 @@ npx ts-node src/poo/aula02_03/exercicio5.ts
 - `exercicio2.ts` (arquivo vazio do enunciado anterior) foi removido; o exercício 2 foi absorvido em `exercicio1.ts` (métodos `pegarLivro`/`devolverLivro`).
 - `exercicio3.ts` é o exercício "achando o erro" (ver `exercicios.md`), mas a resposta está toda dentro de um comentário de bloco — rodar o arquivo não produz nenhuma saída.
 - Esta pasta era `src/aula03` antes da reestruturação; o README anterior descrevia uma classe `Aluno` que não existe mais — o exercício 1 foi reescrito usando `Usuario`.
+- Nome da pasta segue a convenção descrita em `src/poo/README.MD` (aula real - aula de referência); aqui a aula de referência é a aula01.
