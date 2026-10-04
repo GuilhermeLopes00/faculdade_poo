@@ -1,0 +1,1 @@
+export { calcularMulta } from './multa'
